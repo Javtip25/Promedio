@@ -16,10 +16,15 @@ public class Main {
         Double tarea = teclado.nextDouble();
 
         System.out.println("Ingresar la clasificación de evaluación");
-        Double evaluación = teclado.nextDouble();
+        Double evaluacion = teclado.nextDouble();
 
         System.out.println("Ingresar la clasificación de proyecto");
         Double proyecto = teclado.nextDouble();
-        
+
+        //CALCULAR PROMEDIO
+        Double promedio =(tarea+evaluacion+proyecto)/3;
+        System.out.println("El alumno" +nombre+"tiene un promedio de " +promedio);
     }
+
+
 }
